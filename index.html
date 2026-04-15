@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Calendário de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <h1>📅 Meu Calendário de Tarefas</h1>
+
+  <div class="input-area">
+
+    <input id="taskInput" type="text" placeholder="Nova tarefa...">
+
+    <input id="dateInput" type="date">
+
+    <select id="prioritySelect">
+      <option value="alta">🔴 Alta</option>
+      <option value="media">🟡 Média</option>
+      <option value="baixa">🟢 Baixa</option>
+    </select>
+
+    <button onclick="addTask()">Adicionar</button>
+
+  </div>
+
+  <div class="month-nav">
+    <button onclick="changeMonth(-1)">⬅</button>
+    <h2 id="monthTitle"></h2>
+    <button onclick="changeMonth(1)">➡</button>
+  </div>
+
+  <div class="calendar">
+
+    <div class="weekdays">
+      <div>Dom</div>
+      <div>Seg</div>
+      <div>Ter</div>
+      <div>Qua</div>
+      <div>Qui</div>
+      <div>Sex</div>
+      <div>Sáb</div>
+    </div>
+
+    <div id="calendarGrid" class="grid"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
